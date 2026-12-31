@@ -5,7 +5,11 @@
         io.github.hive-agi/hive-events {:git/tag "v0.6.8" :git/sha "0ea5a33"}
 
         ;; Result ADT — ok/err railway for handler returns
-        io.github.hive-agi/hive-dsl {:git/tag "v0.8.6" :git/sha "d434924"}}
+        io.github.hive-agi/hive-dsl {:git/tag "v0.8.6" :git/sha "d434924"}
+
+        ;; hive-events compiles the EDN dispatch predicates of the FSM with sci,
+        ;; and leaves it to the user of such predicates to bring it
+        org.babashka/sci {:mvn/version "0.15.60"}}
 
  :aliases
  {:test {:extra-paths ["test"]
